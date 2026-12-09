@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320" role="img" aria-labelledby="t d">
+<title id="t">Hi, I'm Hoang. Senior Mobile Developer, iOS, Android, Flutter.</title>
+<desc id="d">Building AI-powered consumer apps. A phone screen where an app interface builds itself, then shows Build succeeded.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#161c28"/></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#2f6bff" stop-opacity="0.26"/><stop offset="1" stop-color="#2f6bff" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow2" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#2575fc" stop-opacity="0.35"/><stop offset="1" stop-color="#2575fc" stop-opacity="0"/></radialGradient>
+<linearGradient id="role" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b69cff"/><stop offset="1" stop-color="#5fb4ff"/></linearGradient>
+<linearGradient id="screen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#151a2e"/><stop offset="1" stop-color="#1d1848"/></linearGradient>
+<linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2ee6a6" stop-opacity="0"/><stop offset="1" stop-color="#2ee6a6" stop-opacity="0.35"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#ffffff" fill-opacity="0.07"/></pattern>
+<linearGradient id="hc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f6bff"/><stop offset="1" stop-color="#4f9bff"/></linearGradient>
+<linearGradient id="av" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff7ab6"/><stop offset="1" stop-color="#ffb454"/></linearGradient>
+<clipPath id="card"><path d="M864.8 0c12.32 0 18.48 0 23.19 2.4a22 22 0 0 1 9.61 9.61c2.4 4.71 2.4 10.87 2.4 23.19L900 284.8c0 12.32 0 18.48 -2.4 23.19a22 22 0 0 1 -9.61 9.61c-4.71 2.4 -10.87 2.4 -23.19 2.4L35.2 320c-12.32 0 -18.48 0 -23.19 -2.4a22 22 0 0 1 -9.61 -9.61c-2.4 -4.71 -2.4 -10.87 -2.4 -23.19L0 35.2c0 -12.32 0 -18.48 2.4 -23.19a22 22 0 0 1 9.61 -9.61c4.71 -2.4 10.87 -2.4 23.19 -2.4Z"/></clipPath>
+<clipPath id="scr"><path d="M750.4 36c14.56 0 21.84 0 27.4 2.83a26 26 0 0 1 11.36 11.36c2.83 5.56 2.83 12.84 2.83 27.4L792 246.4c0 14.56 0 21.84 -2.83 27.4a26 26 0 0 1 -11.36 11.36c-5.56 2.83 -12.84 2.83 -27.4 2.83L693.6 288c-14.56 0 -21.84 0 -27.4 -2.83a26 26 0 0 1 -11.36 -11.36c-2.83 -5.56 -2.83 -12.84 -2.83 -27.4L652 77.6c0 -14.56 0 -21.84 2.83 -27.4a26 26 0 0 1 11.36 -11.36c5.56 -2.83 12.84 -2.83 27.4 -2.83Z"/></clipPath>
+</defs>
+<style>
+.h{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:15px;fill:#c9d1d9;}
+.lbl{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:10px;fill:#c9d1d9;}
+
+.d1{animation-delay:.15s}.d2{animation-delay:.3s}.d3{animation-delay:.45s}.d4{animation-delay:.6s}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.ph{opacity:0;animation:cycle 12s infinite;}
+@keyframes cycle{0%{opacity:0}3%{opacity:1}22%{opacity:1}25%{opacity:0}100%{opacity:0}}
+.caret{animation:blink 1s steps(1) infinite;}
+@keyframes blink{50%{opacity:0}}
+.scan{animation:scan 2.8s ease-in-out infinite alternate;}
+@keyframes scan{from{transform:translateY(0)}to{transform:translateY(176px)}}
+
+.a0{animation-delay:.5s}.a1{animation-delay:.65s}.a2{animation-delay:.8s}.a3{animation-delay:.95s}
+@keyframes pop{from{opacity:0;transform:scale(.7)}to{opacity:1;transform:scale(1)}}
+.pulse{animation:pulse 2s ease-in-out infinite;}
+@keyframes pulse{50%{opacity:.35}}
+text{text-rendering:geometricPrecision;}
+@keyframes bob{50%{transform:translateY(-6px)}}
+.b0{animation:kb0 7.0s ease-out infinite;}@keyframes kb0{0%,4.3%{opacity:0;transform:translateY(8px)}10.7%,90%{opacity:1;transform:none}96%,100%{opacity:0;transform:none}}.b1{animation:kb1 7.0s ease-out infinite;}@keyframes kb1{0%,12.9%{opacity:0;transform:translateY(8px)}19.3%,90%{opacity:1;transform:none}96%,100%{opacity:0;transform:none}}.b2{animation:kb2 7.0s ease-out infinite;}@keyframes kb2{0%,21.4%{opacity:0;transform:translateY(8px)}27.9%,90%{opacity:1;transform:none}96%,100%{opacity:0;transform:none}}.b3{animation:kb3 7.0s ease-out infinite;}@keyframes kb3{0%,30.0%{opacity:0;transform:translateY(8px)}36.4%,90%{opacity:1;transform:none}96%,100%{opacity:0;transform:none}}.b4{animation:kb4 7.0s ease-out infinite;}@keyframes kb4{0%,38.6%{opacity:0;transform:translateY(8px)}45.0%,90%{opacity:1;transform:none}96%,100%{opacity:0;transform:none}}.toast{opacity:0;transform-box:fill-box;transform-origin:center;animation:ktoast 7.0s ease-out infinite;}@keyframes ktoast{0%,48.6%{opacity:0;transform:scaleX(.45)}54.3%,88%{opacity:1;transform:none}94%,100%{opacity:0;transform:scaleX(.45)}}
+</style>
+<g clip-path="url(#card)">
+<rect width="900" height="320" fill="url(#bg)"/>
+<circle cx="722" cy="160" r="230" fill="url(#glow)"/>
+</g>
+<path d="M865.1 0.5c12.04 0 18.06 0 22.66 2.34a21.5 21.5 0 0 1 9.4 9.4c2.34 4.6 2.34 10.62 2.34 22.66L899.5 285.1c0 12.04 0 18.06 -2.34 22.66a21.5 21.5 0 0 1 -9.4 9.4c-4.6 2.34 -10.62 2.34 -22.66 2.34L34.9 319.5c-12.04 0 -18.06 0 -22.66 -2.34a21.5 21.5 0 0 1 -9.4 -9.4c-2.34 -4.6 -2.34 -10.62 -2.34 -22.66L0.5 34.9c0 -12.04 0 -18.06 2.34 -22.66a21.5 21.5 0 0 1 9.4 -9.4c4.6 -2.34 10.62 -2.34 22.66 -2.34Z" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+
+<g class="h">
+<g class="in"><rect x="56" y="52" width="196" height="28" rx="14" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.1"/><circle cx="73" cy="66" r="4" fill="#7ee787" class="pulse"/><text x="85" y="71" font-size="13" fill="#9aa4b2" class="h">Ho Chi Minh City · GMT+7</text></g>
+<text x="54" y="138" font-size="48" font-weight="700" fill="#ffffff" class="in d1" letter-spacing="-1">Hi, I'm Hoang</text>
+<text x="56" y="178" font-size="24" font-weight="600" fill="#58a6ff" class="in d2">Senior Mobile Developer</text>
+<text x="56" y="222" font-size="15.5" fill="#9aa4b2" class="h"><tspan x="56">I build mobile apps for iOS and Android with Flutter:</tspan><tspan x="56" dy="24">AI features, polished UI, growth and clean architecture.</tspan></text>
+</g>
+
+<path d="M747.6 26c19.04 0 28.56 0 35.84 3.71a34 34 0 0 1 14.86 14.86c3.71 7.27 3.71 16.79 3.71 35.84L802 243.6c0 19.04 0 28.56 -3.71 35.84a34 34 0 0 1 -14.86 14.86c-7.27 3.71 -16.79 3.71 -35.84 3.71L696.4 298c-19.04 0 -28.56 0 -35.84 -3.71a34 34 0 0 1 -14.86 -14.86c-3.71 -7.27 -3.71 -16.79 -3.71 -35.84L642 80.4c0 -19.04 0 -28.56 3.71 -35.84a34 34 0 0 1 14.86 -14.86c7.27 -3.71 16.79 -3.71 35.84 -3.71Z" fill="#05070c" stroke="#3a4152" stroke-width="2"/>
+<path d="M750.4 36c14.56 0 21.84 0 27.4 2.83a26 26 0 0 1 11.36 11.36c2.83 5.56 2.83 12.84 2.83 27.4L792 246.4c0 14.56 0 21.84 -2.83 27.4a26 26 0 0 1 -11.36 11.36c-5.56 2.83 -12.84 2.83 -27.4 2.83L693.6 288c-14.56 0 -21.84 0 -27.4 -2.83a26 26 0 0 1 -11.36 -11.36c-2.83 -5.56 -2.83 -12.84 -2.83 -27.4L652 77.6c0 -14.56 0 -21.84 2.83 -27.4a26 26 0 0 1 11.36 -11.36c5.56 -2.83 12.84 -2.83 27.4 -2.83Z" fill="url(#screen)"/>
+<rect x="698" y="44" width="48" height="14" rx="7" fill="#000"/>
+<text x="668" y="55" font-size="9.5" font-weight="600" fill="#e6edf3" class="h">9:41</text>
+<g clip-path="url(#scr)">
+<g class="b0"><rect x="662" y="72" width="62" height="10" rx="5" fill="#46506b"/><rect x="662" y="87" width="40" height="6" rx="3" fill="#2c3550"/><circle cx="773" cy="82" r="9" fill="url(#av)"/></g><g class="b1"><path d="M761.2 102c7.28 0 10.92 0 13.7 1.42a13 13 0 0 1 5.68 5.68c1.42 2.78 1.42 6.42 1.42 13.7L782 131.2c0 7.28 0 10.92 -1.42 13.7a13 13 0 0 1 -5.68 5.68c-2.78 1.42 -6.42 1.42 -13.7 1.42L682.8 152c-7.28 0 -10.92 0 -13.7 -1.42a13 13 0 0 1 -5.68 -5.68c-1.42 -2.78 -1.42 -6.42 -1.42 -13.7L662 122.8c0 -7.28 0 -10.92 1.42 -13.7a13 13 0 0 1 5.68 -5.68c2.78 -1.42 6.42 -1.42 13.7 -1.42Z" fill="url(#hc)"/><rect x="673" y="114" width="54" height="7" rx="3.5" fill="#fff" fill-opacity=".92"/><rect x="673" y="126" width="36" height="5" rx="2.5" fill="#fff" fill-opacity=".6"/><rect x="673" y="137" width="30" height="9" rx="4.5" fill="#fff" fill-opacity=".9"/></g><g class="b2"><path d="M700.4 160c6.16 0 9.24 0 11.59 1.2a11 11 0 0 1 4.81 4.81c1.2 2.35 1.2 5.43 1.2 11.59L718 182.4c0 6.16 0 9.24 -1.2 11.59a11 11 0 0 1 -4.81 4.81c-2.35 1.2 -5.43 1.2 -11.59 1.2L679.6 200c-6.16 0 -9.24 0 -11.59 -1.2a11 11 0 0 1 -4.81 -4.81c-1.2 -2.35 -1.2 -5.43 -1.2 -11.59L662 177.6c0 -6.16 0 -9.24 1.2 -11.59a11 11 0 0 1 4.81 -4.81c2.35 -1.2 5.43 -1.2 11.59 -1.2Z" fill="#232a40"/><circle cx="675" cy="173" r="5" fill="#2ee6a6"/><rect x="669" y="184" width="36" height="5" rx="2.5" fill="#46506b"/><path d="M764.4 160c6.16 0 9.24 0 11.59 1.2a11 11 0 0 1 4.81 4.81c1.2 2.35 1.2 5.43 1.2 11.59L782 182.4c0 6.16 0 9.24 -1.2 11.59a11 11 0 0 1 -4.81 4.81c-2.35 1.2 -5.43 1.2 -11.59 1.2L743.6 200c-6.16 0 -9.24 0 -11.59 -1.2a11 11 0 0 1 -4.81 -4.81c-1.2 -2.35 -1.2 -5.43 -1.2 -11.59L726 177.6c0 -6.16 0 -9.24 1.2 -11.59a11 11 0 0 1 4.81 -4.81c2.35 -1.2 5.43 -1.2 11.59 -1.2Z" fill="#232a40"/><circle cx="739" cy="173" r="5" fill="#ffb454"/><rect x="733" y="184" width="30" height="5" rx="2.5" fill="#46506b"/></g><g class="b3"><circle cx="669" cy="214" r="6" fill="#3a4466"/><rect x="681" y="209" width="72" height="6" rx="3" fill="#46506b"/><rect x="681" y="218" width="44" height="4" rx="2" fill="#2c3550"/><circle cx="669" cy="234" r="6" fill="#3a4466"/><rect x="681" y="229" width="60" height="6" rx="3" fill="#46506b"/><rect x="681" y="238" width="52" height="4" rx="2" fill="#2c3550"/></g><g class="b4"><rect x="662" y="250" width="120" height="20" rx="10" fill="#1d2335" stroke="#ffffff" stroke-opacity=".08"/><circle cx="682" cy="260" r="3.2" fill="#58a6ff"/><circle cx="710" cy="260" r="3.2" fill="#46506b"/><circle cx="738" cy="260" r="3.2" fill="#46506b"/><circle cx="764" cy="260" r="3.2" fill="#46506b"/></g>
+</g>
+<g class="toast"><rect x="668" y="40" width="108" height="22" rx="11" fill="#000"/><circle cx="681" cy="51" r="6" fill="#2ea043"/><path d="M678.3 51.2l1.9 1.9 3.6-3.8" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><text x="692" y="54.5" font-size="9.5" font-weight="600" fill="#e6edf3" class="h">Build succeeded</text></g>
+<rect x="696" y="276" width="52" height="4" rx="2" fill="#e6edf3" fill-opacity=".6"/>
+</svg>

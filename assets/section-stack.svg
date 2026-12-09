@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="96" viewBox="0 0 900 96" role="img" aria-label="Tech stack. What I use day to day, grouped by area.">
+<defs>
+<linearGradient id="tg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#58a6ff"/><stop offset="1" stop-color="#58a6ff"/></linearGradient>
+<linearGradient id="gy" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe066"/><stop offset="1" stop-color="#ff9f1c"/></linearGradient>
+<linearGradient id="ln" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4493f8" stop-opacity="0.55"/><stop offset="1" stop-color="#4493f8" stop-opacity="0"/></linearGradient>
+</defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;}</style>
+<path d="M31.8 18c9.52 0 14.28 0 17.92 1.85a17 17 0 0 1 7.43 7.43c1.85 3.64 1.85 8.4 1.85 17.92L59 48.8c0 9.52 0 14.28 -1.85 17.92a17 17 0 0 1 -7.43 7.43c-3.64 1.85 -8.4 1.85 -17.92 1.85L28.2 76c-9.52 0 -14.28 0 -17.92 -1.85a17 17 0 0 1 -7.43 -7.43c-1.85 -3.64 -1.85 -8.4 -1.85 -17.92L1 45.2c0 -9.52 0 -14.28 1.85 -17.92a17 17 0 0 1 7.43 -7.43c3.64 -1.85 8.4 -1.85 17.92 -1.85Z" fill="#161b26" stroke="#ffffff" stroke-opacity="0.12"/>
+<g transform="translate(12 29)"><g><path d="M20.46 20.53 L22.94 20.87 L22.94 23.13 L20.46 23.47 L19.90 25.19 L21.70 26.93 L20.38 28.75 L18.17 27.57 L16.70 28.64 L17.14 31.10 L15.00 31.80 L13.91 29.55 L12.09 29.55 L11.00 31.80 L8.86 31.10 L9.30 28.64 L7.83 27.57 L5.62 28.75 L4.30 26.93 L6.10 25.19 L5.54 23.47 L3.06 23.13 L3.06 20.87 L5.54 20.53 L6.10 18.81 L4.30 17.07 L5.62 15.25 L7.83 16.43 L9.30 15.36 L8.86 12.90 L11.00 12.20 L12.09 14.45 L13.91 14.45 L15.00 12.20 L17.14 12.90 L16.70 15.36 L18.17 16.43 L20.38 15.25 L21.70 17.07 L19.90 18.81Z" fill="url(#tg)"/><circle cx="13" cy="22" r="3.2" fill="#161b33"/><animateTransform attributeName="transform" type="rotate" from="0 13 22" to="360 13 22" dur="8s" repeatCount="indefinite"/></g><g><path d="M30.30 9.20 L32.31 9.47 L32.31 11.73 L30.30 12.00 L29.55 13.56 L30.59 15.30 L28.83 16.70 L27.36 15.31 L25.67 15.69 L24.96 17.59 L22.76 17.09 L22.94 15.07 L21.59 13.99 L19.66 14.61 L18.69 12.58 L20.37 11.47 L20.37 9.73 L18.69 8.62 L19.66 6.59 L21.59 7.21 L22.94 6.13 L22.76 4.11 L24.96 3.61 L25.67 5.51 L27.36 5.89 L28.83 4.50 L30.59 5.90 L29.55 7.64Z" fill="url(#gy)"/><circle cx="25.4" cy="10.6" r="2.2" fill="#161b33"/><animateTransform attributeName="transform" type="rotate" from="0 25.4 10.6" to="-360 25.4 10.6" dur="5.6s" repeatCount="indefinite"/></g></g>
+<text x="82" y="31" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" font-weight="700" letter-spacing="2.5" fill="#4493f8">03</text>
+<text x="81" y="61" font-size="28" font-weight="700" letter-spacing="-0.4" fill="#4493f8">Tech stack</text>
+<rect x="241" y="51" width="657" height="2" rx="1" fill="url(#ln)"/>
+<text x="82" y="85" font-size="14.5" fill="#7d8590">What I use day to day, grouped by area.</text>
+</svg>

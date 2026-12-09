@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="96" viewBox="0 0 900 96" role="img" aria-label="Apps I work on. Live on the App Store. Tap a card to open it.">
+<defs>
+<linearGradient id="tg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#58a6ff"/><stop offset="1" stop-color="#58a6ff"/></linearGradient>
+<linearGradient id="gy" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe066"/><stop offset="1" stop-color="#ff9f1c"/></linearGradient>
+<linearGradient id="ln" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4493f8" stop-opacity="0.55"/><stop offset="1" stop-color="#4493f8" stop-opacity="0"/></linearGradient>
+</defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;}</style>
+<path d="M31.8 18c9.52 0 14.28 0 17.92 1.85a17 17 0 0 1 7.43 7.43c1.85 3.64 1.85 8.4 1.85 17.92L59 48.8c0 9.52 0 14.28 -1.85 17.92a17 17 0 0 1 -7.43 7.43c-3.64 1.85 -8.4 1.85 -17.92 1.85L28.2 76c-9.52 0 -14.28 0 -17.92 -1.85a17 17 0 0 1 -7.43 -7.43c-1.85 -3.64 -1.85 -8.4 -1.85 -17.92L1 45.2c0 -9.52 0 -14.28 1.85 -17.92a17 17 0 0 1 7.43 -7.43c3.64 -1.85 8.4 -1.85 17.92 -1.85Z" fill="#161b26" stroke="#ffffff" stroke-opacity="0.12"/>
+<g transform="translate(12 29)"><g transform="translate(15 21)"><path d="M0 -11 Q0 0 11 0 Q0 0 0 11 Q0 0 -11 0 Q0 0 0 -11Z" fill="url(#gy)"><animateTransform attributeName="transform" type="scale" values="1;0.72;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="2.6s" begin="0s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0.75;1" dur="2.6s" begin="0s" repeatCount="indefinite"/></path></g><g transform="translate(28 8.5)"><path d="M0 -5 Q0 0 5 0 Q0 0 0 5 Q0 0 -5 0 Q0 0 0 -5Z" fill="#58a6ff"><animateTransform attributeName="transform" type="scale" values="1;0.72;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="2.2s" begin="-0.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0.75;1" dur="2.2s" begin="-0.8s" repeatCount="indefinite"/></path></g><g transform="translate(29 28)"><path d="M0 -4 Q0 0 4 0 Q0 0 0 4 Q0 0 -4 0 Q0 0 0 -4Z" fill="#5fb4ff"><animateTransform attributeName="transform" type="scale" values="1;0.72;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="1.9s" begin="-1.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0.75;1" dur="1.9s" begin="-1.4s" repeatCount="indefinite"/></path></g></g>
+<text x="82" y="31" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" font-weight="700" letter-spacing="2.5" fill="#4493f8">02</text>
+<text x="81" y="61" font-size="28" font-weight="700" letter-spacing="-0.4" fill="#4493f8">Apps I work on</text>
+<rect x="287" y="51" width="611" height="2" rx="1" fill="url(#ln)"/>
+<text x="82" y="85" font-size="14.5" fill="#7d8590">Live on the App Store. Tap a card to open it.</text>
+</svg>
